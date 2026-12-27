@@ -8,13 +8,13 @@ Este repositório reúne os projetos desenvolvidos na trilha **Ignite React** da
 | :--- | :--- | :--- |
 | **1 IGNITE FEED** | Finalizado | Feed de posts e comentários em React + TypeScript com Vite, CSS Modules e `date-fns`. Permite adicionar, validar, excluir e aplaudir comentários. |
 | **2 TODO LIST** | Finalizado | Lista de tarefas (Desafio 01) em React + TypeScript com Tailwind CSS e persistência em `localStorage`. Permite adicionar, concluir e excluir tarefas com contadores. |
-| **react-timer** | Em andamento | Temporizador estilo Pomodoro com React, TypeScript, Vite, `styled-components`, `react-router-dom`, `react-hook-form` e `zod`. |
+| **react-timer** | Incompleto (arquivado) | Temporizador estilo Pomodoro com React, TypeScript, Vite, `styled-components`, `react-router-dom`, `react-hook-form` e `zod`. Mantido apenas para registro de estudo (sem previsão de continuidade). |
 
-### Pendências em `react-timer`
-- Mover `CyclesContext` para um Provider global na aplicação para compartilhar os ciclos entre `Home` e `History`.
-- Substituir os dados estáticos da página `History` pelos ciclos reais (e corrigir o cabeçalho `Duração` duplicado).
-- Adicionar persistência em `localStorage` e resetar `activeCycleId` ao finalizar um ciclo.
-- Atualizar o `README.md` interno (atualmente com o template padrão do Vite).
+### Estado em que `react-timer` foi arquivado
+- `CyclesContext` está restrito à `Home` (não é compartilhado com `History`).
+- A página `History` usa dados estáticos de exemplo (e possui o cabeçalho `Duração` duplicado).
+- Não há persistência em `localStorage`, e `activeCycleId` não é resetado ao finalizar um ciclo.
+- O `README.md` interno ainda é o template padrão do Vite.
 
 ## Como executar
 
